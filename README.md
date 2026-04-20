@@ -10,7 +10,7 @@
 
 
 ## Video Demo
-<video controls src="Video.mp4" title="Title"></video>
+[Nhấn vào đây để xem Video Demo của em] https://drive.google.com/file/d/1PlIwV8rHwm5SyS0brBU5r4Et3i0O7NyX/view?usp=sharing
 
 
 ## Hình ảnh Demo
