@@ -16,21 +16,21 @@
 ## Hình ảnh Demo
 ![alt text](MSSV_01_login.png)
 
-![alt text](MSSV_02_autologin-1.png) 
+![alt text](MSSV_02_autologin.png) 
 
-![alt text](MSSV_03_logout-1.png) 
+![alt text](MSSV_03_logout.png) 
 
-![alt text](MSSV_04_addcart-1.png)
+![alt text](MSSV_04_addcart.png)
 
-![alt text](MSSV_05_cart_reload-1.png) 
+![alt text](MSSV_05_cart_reload.png) 
 
-![alt text](MSSV_06_cart_update-1.png) 
+![alt text](MSSV_06_cart_update.png) 
 
-![alt text](MSSV_07_checkout-1.png) 
+![alt text](MSSV_07_checkout.png) 
 
-![alt text](MSSV_08_orders-1.png) 
+![alt text](MSSV_08_orders.png) 
 
-![alt text](MSSV_09_orders_reload-1.png)
+![alt text](MSSV_09_orders_reload.png)
 
 
 ## Trả lời câu hỏi
