@@ -1,50 +1,60 @@
-# Welcome to your Expo app 👋
+# Thuchanh20.04
+## Thông tin sinh viên
+- Họ tên: Lại Ngọc Anh
+- Mã SV: 23810310430
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+## Hướng dẫn chạy app
+1. Clone repo này về máy: `git clone https://github.com/bimbimws10-hue/Thuc-hanh-20.4.git`
+2. Cài đặt dependencies: `npm install` (hoặc `yarn install`)
+3. Chạy app: `npm start` (hoặc `npx expo start` / `react-native run-android`)
 
-## Get started
 
-1. Install dependencies
+## Video Demo
+<video controls src="Video.mp4" title="Title"></video>
 
-   ```bash
-   npm install
-   ```
 
-2. Start the app
+## Hình ảnh Demo
+![alt text](MSSV_01_login.png)
 
-   ```bash
-   npx expo start
-   ```
+![alt text](MSSV_02_autologin-1.png) 
 
-In the output, you'll find options to open the app in a
+![alt text](MSSV_03_logout-1.png) 
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
+![alt text](MSSV_04_addcart-1.png)
 
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
+![alt text](MSSV_05_cart_reload-1.png) 
 
-## Get a fresh project
+![alt text](MSSV_06_cart_update-1.png) 
 
-When you're ready, run:
+![alt text](MSSV_07_checkout-1.png) 
 
-```bash
-npm run reset-project
-```
+![alt text](MSSV_08_orders-1.png) 
 
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
+![alt text](MSSV_09_orders_reload-1.png)
 
-## Learn more
 
-To learn more about developing your project with Expo, look at the following resources:
-
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
-
-## Join the community
-
-Join our community of developers creating universal apps.
-
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+## Trả lời câu hỏi
+4.1. AsyncStorage hoạt động như thế nào?
+AsyncStorage là cơ chế lưu trữ dữ liệu cục bộ trong React Native dưới dạng key–value. Dữ liệu được lưu trực tiếp trên thiết bị của người dùng và tồn tại ngay cả khi ứng dụng đã tắt.
+AsyncStorage hoạt động theo cơ chế bất đồng bộ (asynchronous), nghĩa là các thao tác đọc/ghi dữ liệu không làm gián đoạn luồng xử lý chính của ứng dụng. Khi lưu các kiểu dữ liệu phức tạp như object hoặc array, cần chuyển đổi sang chuỗi bằng JSON.stringify() và khi đọc dữ liệu cần dùng JSON.parse() để khôi phục lại cấu trúc ban đầu.
+4.2. Vì sao sử dụng AsyncStorage thay vì biến state?
+Biến state (ví dụ useState) chỉ lưu trữ dữ liệu tạm thời trong bộ nhớ (RAM) và sẽ bị mất khi ứng dụng bị đóng hoặc reload.
+Trong khi đó, AsyncStorage cho phép lưu trữ dữ liệu lâu dài trên thiết bị, giúp duy trì trạng thái của ứng dụng giữa các lần sử dụng.
+Ví dụ:
+•	Nếu chỉ dùng state để lưu giỏ hàng, khi người dùng thoát ứng dụng thì dữ liệu sẽ bị mất. 
+•	Khi sử dụng AsyncStorage, dữ liệu giỏ hàng vẫn được giữ lại khi mở lại ứng dụng. 
+Do đó, AsyncStorage phù hợp với các dữ liệu cần lưu trữ lâu dài như: giỏ hàng, đơn hàng, thông tin đăng nhập.
+4.3. So sánh AsyncStorage và Context API
+AsyncStorage và Context API phục vụ các mục đích khác nhau trong ứng dụng:
+•	AsyncStorage: 
+o	Dùng để lưu trữ dữ liệu lâu dài trên thiết bị 
+o	Dữ liệu vẫn tồn tại sau khi tắt ứng dụng 
+o	Hoạt động bất đồng bộ, tốc độ chậm hơn do liên quan đến I/O 
+•	Context API: 
+o	Dùng để quản lý và chia sẻ state trong toàn bộ ứng dụng 
+o	Dữ liệu chỉ tồn tại khi ứng dụng đang chạy 
+o	Truy xuất nhanh do lưu trong bộ nhớ 
+Trong thực tế, hai công nghệ này thường được kết hợp với nhau:
+•	Context API quản lý state để cập nhật giao diện theo thời gian thực 
+•	AsyncStorage dùng để lưu trữ dữ liệu lâu dài 
+Cách tiếp cận này giúp đảm bảo vừa có hiệu năng tốt, vừa duy trì được dữ liệu giữa các lần sử dụng ứng dụng.
