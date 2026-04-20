@@ -34,17 +34,19 @@
 
 
 ## Trả lời câu hỏi
-4.1. AsyncStorage hoạt động như thế nào?
+      4.1. AsyncStorage hoạt động như thế nào?
 AsyncStorage là cơ chế lưu trữ dữ liệu cục bộ trong React Native dưới dạng key–value. Dữ liệu được lưu trực tiếp trên thiết bị của người dùng và tồn tại ngay cả khi ứng dụng đã tắt.
 AsyncStorage hoạt động theo cơ chế bất đồng bộ (asynchronous), nghĩa là các thao tác đọc/ghi dữ liệu không làm gián đoạn luồng xử lý chính của ứng dụng. Khi lưu các kiểu dữ liệu phức tạp như object hoặc array, cần chuyển đổi sang chuỗi bằng JSON.stringify() và khi đọc dữ liệu cần dùng JSON.parse() để khôi phục lại cấu trúc ban đầu.
-4.2. Vì sao sử dụng AsyncStorage thay vì biến state?
+
+      4.2. Vì sao sử dụng AsyncStorage thay vì biến state?
 Biến state (ví dụ useState) chỉ lưu trữ dữ liệu tạm thời trong bộ nhớ (RAM) và sẽ bị mất khi ứng dụng bị đóng hoặc reload.
 Trong khi đó, AsyncStorage cho phép lưu trữ dữ liệu lâu dài trên thiết bị, giúp duy trì trạng thái của ứng dụng giữa các lần sử dụng.
 Ví dụ:
 •	Nếu chỉ dùng state để lưu giỏ hàng, khi người dùng thoát ứng dụng thì dữ liệu sẽ bị mất. 
 •	Khi sử dụng AsyncStorage, dữ liệu giỏ hàng vẫn được giữ lại khi mở lại ứng dụng. 
 Do đó, AsyncStorage phù hợp với các dữ liệu cần lưu trữ lâu dài như: giỏ hàng, đơn hàng, thông tin đăng nhập.
-4.3. So sánh AsyncStorage và Context API
+
+      4.3. So sánh AsyncStorage và Context API
 AsyncStorage và Context API phục vụ các mục đích khác nhau trong ứng dụng:
 •	AsyncStorage: 
 o	Dùng để lưu trữ dữ liệu lâu dài trên thiết bị 
